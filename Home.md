@@ -4,4 +4,4 @@ FreeTACOS (Free and Transparent Arinc Compliant Operating System) is a RTOS with
 
 In FreeTACOS wiki you can find:
 
-Coding style guidelines
+* [Coding Style Guidelines](https://github.com/CTxD/FreeTACOS/wiki/Coding-Style-Guidelines)
