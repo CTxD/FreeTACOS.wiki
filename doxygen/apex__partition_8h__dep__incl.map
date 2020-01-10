@@ -1,0 +1,11 @@
+<map id="src/libuser/apex/apex_partition.h" name="src/libuser/apex/apex_partition.h">
+<area shape="rect" id="node2" href="$arinc__module_8cpp.html" title="src/kernel/arinc_module.cpp" alt="" coords="179,423,381,449"/>
+<area shape="rect" id="node3" href="$config_8cpp.html" title="src/kernel/config.cpp" alt="" coords="678,423,831,449"/>
+<area shape="rect" id="node4" href="$types_2partition_8h.html" title="src/types/partition.h" alt="" coords="144,266,293,293"/>
+<area shape="rect" id="node6" href="$error__action_8h.html" title="src/types/error_action.h" alt="" coords="415,95,588,121"/>
+<area shape="rect" id="node5" href="$arinc__module_8h.html" title="src/types/arinc_module.h" alt="" coords="433,348,615,375"/>
+<area shape="rect" id="node7" href="$module__hm__table_8h.html" title="src/types/module_hm\l_table.h" alt="" coords="725,259,885,300"/>
+<area shape="rect" id="node8" href="$system__state__entry_8h.html" title="src/types/system_state\l_entry.h" alt="" coords="317,259,488,300"/>
+<area shape="rect" id="node9" href="$multipartition__hm__table_8h.html" title="src/types/multipartition\l_hm_table.h" alt="" coords="441,169,610,211"/>
+<area shape="rect" id="node10" href="$partition__hm__table_8h.html" title="src/types/partition\l_hm_table.h" alt="" coords="563,259,701,300"/>
+</map>
